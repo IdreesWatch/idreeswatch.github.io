@@ -48,6 +48,18 @@ function createCard(packageInfo) {
     meta.append(item);
   }
 
+  const resources = [
+    [packageInfo.source_url, "Source code"],
+    [packageInfo.license_url, "Third-party licenses"],
+  ];
+  for (const [url, label] of resources) {
+    if (!url?.startsWith("https://idreeswatch.github.io/app-store/")) continue;
+    const link = document.createElement("a");
+    link.href = url;
+    link.textContent = label;
+    meta.append(link);
+  }
+
   card.append(heading, availability, summary, meta);
 
   if (!pending && packageInfo.package_url) {

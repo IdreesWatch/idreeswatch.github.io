@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-16T03:07:50.091Z",
+  "generated_at": "2026-12-11T00:58:39.911Z",
   "packages": [
     {
       "id": "org.idreeswatch.peanutgb",
@@ -37,7 +37,7 @@
     {
       "id": "org.idreeswatch.tiny386",
       "name": "tiny386",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "IdreesWatch",
       "summary": "A 386 PC for the watch. Add BIOS files and a disk image.",
       "kind": "app",
@@ -45,15 +45,16 @@
       "entry": "idreeswatch_module",
       "icon": "tiny386",
       "min_os_api": 3,
-      "size_bytes": 186304,
-      "package_url": "https://idreeswatch.github.io/app-store/packages/org.idreeswatch.tiny386/1.0.1/package.iwpkg",
-      "sha256": "355b33fb16fca1edc58389c2221527d6dc0ce1cb59c921a680b9f720478add88",
-      "availability": "available"
+      "size_bytes": 186928,
+      "package_url": "https://idreeswatch.github.io/app-store/packages/org.idreeswatch.tiny386/1.0.2/package.iwpkg",
+      "sha256": "f2ec01a5c42724f97e11a835d57377b6591b26b8b6310d00ad04e6a5ad987dc2",
+      "availability": "available",
+      "license_url": "https://idreeswatch.github.io/app-store/packages/org.idreeswatch.tiny386/1.0.2/THIRD-PARTY-NOTICES.txt"
     },
     {
       "id": "org.idreeswatch.nes",
       "name": "NES",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "IdreesWatch",
       "summary": "Play NES games with touch controls and sound.",
       "kind": "app",
@@ -61,11 +62,11 @@
       "entry": "idreeswatch_module",
       "icon": "gamepad",
       "min_os_api": 2,
-      "size_bytes": 41788,
-      "package_url": "https://idreeswatch.github.io/app-store/packages/org.idreeswatch.nes/2.1.3/package.iwpkg",
-      "sha256": "937bc1eb6796e026ff3dbcd95c6e0126030f5e872757afe1ba9572671a1e1b2c",
+      "size_bytes": 127484,
+      "package_url": "https://idreeswatch.github.io/app-store/packages/org.idreeswatch.nes/2.1.4/package.iwpkg",
+      "sha256": "47cb34335d035d634df3e51076159e985f0744cb4a5bb09062d1ca3e265c923e",
       "availability": "available",
-      "source_url": "https://idreeswatch.github.io/app-store/sources/org.idreeswatch.nes/2.1.3/source.zip"
+      "source_url": "https://idreeswatch.github.io/app-store/sources/org.idreeswatch.nes/2.1.4/source.zip"
     },
     {
       "id": "org.idreeswatch.theme.citrus",
